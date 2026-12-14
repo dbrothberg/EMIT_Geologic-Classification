@@ -1,9 +1,9 @@
 # EMIT_Geologic-Classification
 
-Using EMIT hyperspectral data to train and test supervised ML classification models using the published geology map for classes and testing.
+Using EMIT hyperspectral data to train and evaluate supervised machine learning classification models, with a published geologic map providing reference class labels.
 
-Data preprocessing.ipynb includes setting up the hyperspectral data as well as the geologic unit class data to be utilized in training the ML models. 
+`data preprocessing.ipynb` prepares the hyperspectral and geologic unit data for machine learning. The remaining three notebooks implement Logistic Regression, Random Forest, and Support Vector Machine classification.
 
-The other 3 notebooks include one notebook each for 3 different ML models.
+**Data access:** https://drive.google.com/drive/folders/1JU_VT_kc4SU6STcixvSgIOyvb_gtMDO-?usp=sharing
 
-Data access: https://drive.google.com/drive/folders/1JU_VT_kc4SU6STcixvSgIOyvb_gtMDO-?usp=sharing
+**Reproducibility:** All notebooks were developed and executed in Google Colab. To reproduce the analysis, preserve the provided data folder structure, adjust the initial working directory to your own Google Drive location, and run the preprocessing notebook before the classification notebooks.
